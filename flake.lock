@@ -139,6 +139,18 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/589916.diff"
       }
     },
+    "nixpkgs-patch-virtualbox-fix-eval": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-X415DUZiXnn35gEnLLDMrci/MJ/h7YrtvMmYokRo9Oc=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/594659.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/594659.diff"
+      }
+    },
     "nixpkgs-patcher": {
       "locked": {
         "lastModified": 1793529490,
@@ -178,11 +190,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795940530,
-        "narHash": "sha256-GIH6VqJCd20PJcCD4AmJYdD9EN7l/enYe7or+ao0o0E=",
+        "lastModified": 1795985611,
+        "narHash": "sha256-5BhA4j4uWvElVCldY276gezzv32UBg44TsE89nVavk8=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "a5c2932884f5829ee8ebf99697b2202333001650",
+        "rev": "d79ab499f29efdb40ffbc10fb771559637634def",
         "type": "github"
       },
       "original": {
@@ -200,6 +212,7 @@
         "nixpkgs-develop": "nixpkgs-develop",
         "nixpkgs-master": "nixpkgs-master",
         "nixpkgs-patch-lumo-desktop": "nixpkgs-patch-lumo-desktop",
+        "nixpkgs-patch-virtualbox-fix-eval": "nixpkgs-patch-virtualbox-fix-eval",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nixpkgs-stable": "nixpkgs-stable",
         "nur": "nur",
