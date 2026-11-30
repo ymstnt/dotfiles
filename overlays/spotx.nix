@@ -3,7 +3,7 @@
 (final: prev:
 let
   spotx = prev.fetchurl {
-    url = "https://raw.githubusercontent.com/SpotX-Official/SpotX-Bash/12cfe5dcec1d82cb613d8aa8dd60f4cd181dfb06/spotx.sh";
+    url = "https://raw.githubusercontent.com/SpotX-Official/SpotX-Bash/c15f79f705c463b8c7656731b42379019ebaffe8/spotx.sh";
     hash = "sha256-ruptTkIhcnlRkvpGnyfx9tmjVZoUWCv0vzXDvVLemp8=";
   };
 in
