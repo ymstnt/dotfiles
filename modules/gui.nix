@@ -14,6 +14,7 @@
     obs-studio
     onlyoffice-desktopeditors
     qalculate-gtk
+    nur.repos.gepbird.sunbird
     teamspeak6-client
     telegram-desktop
     tenacity
