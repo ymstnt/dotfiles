@@ -142,7 +142,7 @@
     "nixpkgs-patch-virtualbox-fix-eval": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-X415DUZiXnn35gEnLLDMrci/MJ/h7YrtvMmYokRo9Oc=",
+        "narHash": "sha256-ZLYGpDx/WLS5h3vkzqJI3FgD1zi4p3Z9K1yeWgnKnU0=",
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/594659.diff"
       },
