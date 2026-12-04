@@ -1,8 +1,8 @@
-{ nixpkgs-stable, nixpkgs-master, nixpkgs-develop,  ... }:
+{ nixpkgs-unstable, nixpkgs-master, nixpkgs-develop,  ... }:
 # When applied, the master nixpkgs set (declared in the flake inputs) will
 # be accessible through 'pkgs.master'
 (final: _prev: {
-  stable = import nixpkgs-stable {
+  unstable = import nixpkgs-unstable {
     system = final.stdenv.hostPlatform.system;
     config.allowUnfree = true;
     config.allowUnfreePredicate = _: true;

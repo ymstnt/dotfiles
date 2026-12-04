@@ -66,7 +66,7 @@
         yzhang.markdown-all-in-one
         # Themes
         piousdeer.adwaita-theme
-      ]) ++ (with pkgs.stable.vscode-extensions; [
+      ]) ++ (with pkgs.vscode-extensions; [
         astro-build.astro-vscode
       ]);
     };

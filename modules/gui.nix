@@ -44,7 +44,7 @@
     packet
     pika-backup
     rnote
-    stable.mission-center
+    mission-center
     typesetter
   ]) ++ (with pkgs.kdePackages; [
     kdenlive
