@@ -31,10 +31,6 @@
       url = "https://github.com/NixOS/nixpkgs/pull/589916.diff";
       flake = false;
     };
-    nixpkgs-patch-virtualbox-fix-eval = {
-      url = "https://github.com/NixOS/nixpkgs/pull/594659.diff";
-      flake = false;
-    };
   };
 
   outputs =
