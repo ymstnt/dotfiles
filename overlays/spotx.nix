@@ -4,7 +4,7 @@
 let
   spotx = prev.fetchurl {
     url = "https://raw.githubusercontent.com/SpotX-Official/SpotX-Bash/c15f79f705c463b8c7656731b42379019ebaffe8/spotx.sh";
-    hash = "sha256-ruptTkIhcnlRkvpGnyfx9tmjVZoUWCv0vzXDvVLemp8=";
+    hash = "sha256-XGYwpdENqHHAIqUgRWOfctpiruCAHxwaXD/h4/4xaIc=";
   };
 in
   {
