@@ -3,6 +3,9 @@ keys:
   - &andromeda_ymstnt age1wua7529nr4f3a7nkuj6e8mvvjl9pp9mklnnzcxny0urz7mwes4vqkhu23s
   - &cassiopeia age14zt0vdepscpwym95nqqku49kje9prwm4ufy929wq4mcu8q59yd9sp0s5lf
   - &cassiopeia_ymstnt age1zugse00qnfdw28utfuhsljhz27yxgzgkl3cc67dmc7zvr47t89qsn82ryl
+  - &lacerta age1nlm07n9wzxsw2y488v28fvw2y52rpj84alq3zrsj6rzuxqps5fqsd54q5j
+  - &lacerta_ymstnt age16d6ee0ugelqkaf8g0ncvhl68cy284ssz94qnt7ra97575n8zmqzsemvldt
+  
 creation_rules:
   - path_regex: secrets/secrets.yaml$
     key_groups:
@@ -11,3 +14,5 @@ creation_rules:
         - *andromeda_ymstnt
         - *cassiopeia
         - *cassiopeia_ymstnt
+        - *lacerta
+        - *lacerta_ymstnt
