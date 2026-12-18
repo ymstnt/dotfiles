@@ -31,6 +31,10 @@
       url = "https://github.com/NixOS/nixpkgs/pull/589916.diff";
       flake = false;
     };
+    nixpkgs-patch-lumo-code = {
+     url = "https://github.com/NixOS/nixpkgs/pull/600453.diff";
+     flake = false; 
+    };
   };
 
   outputs =

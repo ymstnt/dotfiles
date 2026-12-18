@@ -3,6 +3,7 @@
 {
   hm.home.packages = with pkgs; [
     proton-lumo
+    proton-lumo-code
     proton-vpn
     protonmail-desktop
   ];

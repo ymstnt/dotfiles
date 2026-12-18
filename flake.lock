@@ -127,6 +127,18 @@
         "type": "github"
       }
     },
+    "nixpkgs-patch-lumo-code": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-PHXO+C3FU8k9I9mvmthrL3KkpMvW0z7dK2D41bvyEL4=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/600453.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/600453.diff"
+      }
+    },
     "nixpkgs-patch-lumo-desktop": {
       "flake": false,
       "locked": {
@@ -199,6 +211,7 @@
         "nixpkgs": "nixpkgs",
         "nixpkgs-develop": "nixpkgs-develop",
         "nixpkgs-master": "nixpkgs-master",
+        "nixpkgs-patch-lumo-code": "nixpkgs-patch-lumo-code",
         "nixpkgs-patch-lumo-desktop": "nixpkgs-patch-lumo-desktop",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nixpkgs-unstable": "nixpkgs-unstable",
