@@ -29,8 +29,10 @@
         '';
         maxGenerations = 10;
         style = {
+          wallpapers = [ ];
           interface = {
             helpHidden = true;
+            branding = "lacerta | ThinkPad X13 G6";
           };
         };
         secureBoot.enable = true;
