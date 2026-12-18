@@ -22,11 +22,6 @@
       efi.canTouchEfiVariables = true;
       limine = {
         enable = true;
-        extraEntries = ''
-          /Windows 11
-            protocol: efi
-            path: boot():/EFI/Microsoft/Boot/bootmgfw.efi
-        '';
         maxGenerations = 10;
         style = {
           wallpapers = [ ];
