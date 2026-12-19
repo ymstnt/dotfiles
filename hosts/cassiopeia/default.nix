@@ -8,6 +8,7 @@
         "flatpak"
         "games"
         "gpu-screen-recorder"
+        "nix-serve"
         "packettracer"
         "steam"
         "touchpad"
