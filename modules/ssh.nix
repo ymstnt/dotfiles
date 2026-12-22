@@ -52,8 +52,4 @@
       };
     };
   };
-
-  hm.services.ssh-agent = {
-    enable = true;
-  };
 }
