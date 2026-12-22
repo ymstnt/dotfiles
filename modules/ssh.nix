@@ -19,6 +19,7 @@
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIII9UycYkb0wiOYDA8z1M2XdIijp6mT64z7r4nZQEhgn ymstnt@lacerta"
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKLQKmZDSyZvpXqaqLigdrQEJzrcu4ry0zGydZipliPZ ymstnt@vela"
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICRh9g9ZttYswCxdIE7KYL3xs4JZqhDCUc5BYjDMxFph ymstnt@antlia"
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBFMbDkjW4Bei6BIQRNzoAyed+1klLFjumE6Og6GhMsz ymstnt@raspi-doboz"
   ];
 
   hm.programs.ssh = {
