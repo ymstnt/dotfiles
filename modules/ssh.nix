@@ -56,6 +56,9 @@
       "git.tchfoo.com" = {
         Port = 42728;
       };
+      "knot.tchfoo.com" = {
+        Port = 42729;
+      };
     };
   };
 }
