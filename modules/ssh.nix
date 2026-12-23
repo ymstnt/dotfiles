@@ -35,7 +35,7 @@
     settings = {
       "*" = {
         StrictHostKeyChecking = "no";
-        IdentityFile = "~/.ssh/id_ed25519";
+        IdentityFile = "~/.ssh/id_mldsa44_ed25519";
       };
       "raspi.tchfoo.com" = {
         Port = 42727;
