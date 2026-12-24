@@ -27,13 +27,17 @@
       url = "github:blip-net/nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nixcord = {
+      url = "github:4evy/nixcord";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     nixpkgs-patch-lumo-desktop = {
       url = "https://github.com/NixOS/nixpkgs/pull/589916.diff";
       flake = false;
     };
     nixpkgs-patch-lumo-code = {
-     url = "https://github.com/NixOS/nixpkgs/pull/600453.diff";
-     flake = false; 
+      url = "https://github.com/NixOS/nixpkgs/pull/600453.diff";
+      flake = false;
     };
   };
 
