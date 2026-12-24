@@ -13,7 +13,6 @@
     mpv
     obs-studio
     qalculate-gtk
-    nur.repos.gepbird.sunbird
     teamspeak6-client
     telegram-desktop
     tenacity
@@ -26,7 +25,6 @@
     nur.repos.ymstnt.beeper
     nur.repos.ymstnt.deepdwn
     nur.repos.ymstnt.eidos-lite
-    discord
     drawio
     filen-desktop
     grayjay
