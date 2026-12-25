@@ -9,7 +9,6 @@
         "games"
         "gpu-screen-recorder"
         "packettracer"
-        "steam"
         "touchpad"
         "via"
         "virtualbox"
