@@ -64,6 +64,7 @@
       "org/gnome/desktop/interface" = {
         color-scheme = "prefer-dark";
         gtk-theme = "adw-gtk3-dark";
+        icon-theme = "MoreWaita";
       };
       "org/gnome/desktop/wm/preferences" = {
         button-layout = "appmenu:close";
@@ -119,6 +120,7 @@
       dconf-editor
       gnome-extension-manager
       gnome-tweaks
+      morewaita-icon-theme
       papers
       refine
     ]) ++ (with pkgs.gnomeExtensions; [
