@@ -51,6 +51,7 @@
           "brave-origin.desktop"
           "thunderbird.desktop"
           "discord.desktop"
+          "com.discord.libdiscord.desktop"
           "beepertexts.desktop"
           "org.gnome.Console.desktop"
           "HiFile.desktop"
