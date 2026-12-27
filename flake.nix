@@ -68,7 +68,6 @@
         in
         {
           andromeda = mkSystem ./hosts/andromeda;
-          cassiopeia = mkSystem ./hosts/cassiopeia;
           lacerta = mkSystem ./hosts/lacerta;
         };
       nixosModules = import ./modules;
