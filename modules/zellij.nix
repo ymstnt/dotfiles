@@ -1,9 +1,10 @@
-{ config, ... }:
+{ config, pkgs, ... }:
 
 {
   hm.programs = {
     zellij = {
       enable = true;
+      package = pkgs.unstable.zellij;
       settings = {
         show_startup_tips = false;
         session_name = "main";
