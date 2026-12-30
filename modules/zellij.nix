@@ -5,10 +5,11 @@
     zellij = {
       enable = true;
       package = pkgs.unstable.zellij;
+      attachExistingSession = true;
       settings = {
         show_startup_tips = false;
         session_name = "main";
-        #attach_to_session = true; Disabled until https://github.com/zellij-org/zellij/issues/5643 is fixed
+        attach_to_session = true; # Fixed by overlay: https://github.com/zellij-org/zellij/issues/5643
         mouse_hover_tips = false;
         nested_session_handling = "descend";
         session_serialization = true;
@@ -77,9 +78,5 @@
         };
       };
     };
-    # Workaround for https://github.com/zellij-org/zellij/issues/5643
-    zsh.initContent = ''
-      [ ! "$ZELLIJ_SESSION_NAME" ] && zellij attach ${config.hm.programs.zellij.settings.session_name}
-    '';
   };
 }
