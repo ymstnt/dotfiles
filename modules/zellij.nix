@@ -76,6 +76,32 @@
             }
           ];
         };
+        terminal = {
+          font = "JetBrainsMonoNL Nerd Font";
+          font_tsize = 12;
+          cursor_style = "block";
+          theme = {
+            background = "#1C1C1F";
+            foreground = "#FFFFFF";
+            cursor = "#FFFFFF";
+            black = "#241F31";
+            red = "#C01C28";
+            green = "#2EC27E";
+            yellow = "#F5C211";
+            blue = "#1E78E4";
+            magenta = "#9841BB";
+            cyan = "#0AB9DC";
+            white = "#C0BFBC";
+            bright_black = "#C0BFBC";
+            bright_red = "#ED333B";
+            bright_green = "#ED333B";
+            bright_yellow = "#F8E45C";
+            bright_blue = "#51A1FF";
+            bright_magenta = "#C061CB";
+            bright_cyan = "#4FD2FD";
+            bright_white = "#F6F5F4";
+          };
+        };
       };
     };
   };
