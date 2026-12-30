@@ -1,10 +1,11 @@
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   hm.programs = {
     zellij = {
       enable = true;
       package = pkgs.unstable.zellij;
+      enableZshIntegration = true;
       attachExistingSession = true;
       settings = {
         show_startup_tips = false;
