@@ -75,6 +75,13 @@
           "<Super><Shift>S"
         ];
       };
+      "org/gnome/Console" = {
+        audible-bell = false;
+        custom-font = "JetBrainsMonoNL Nerd Font 12";
+        font-scale = 1;
+        ignore-scrollback-limit = true;
+        use-system-font = false;
+      };
     };
 
     gtk = {
