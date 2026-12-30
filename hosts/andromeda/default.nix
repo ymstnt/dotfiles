@@ -6,6 +6,7 @@
       self.nixosModules.allImportsExcept [
         "nix-serve"
         "vmware"
+        "winboat"
       ];
 
   boot = {
