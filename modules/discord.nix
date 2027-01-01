@@ -280,11 +280,6 @@
       imageZoom = {
         showMetadata = true;
       };
-      Jumpscare = {
-        imageSource = "https://github.com/Equicord/Equibored/blob/main/icons/jumpscare/troll.gif?raw=true";
-        audioSource = "https://github.com/Equicord/Equibored/raw/main/sounds/jumpscare/trollolol.mp3?raw=true";
-        chance = 1000;
-      };
       questify = {
         disableRelocationNotices = true;
       };
