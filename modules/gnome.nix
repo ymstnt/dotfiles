@@ -53,6 +53,7 @@
           "discord.desktop"
           "com.discord.libdiscord.desktop"
           "beepertexts.desktop"
+          "dev.zellij.Zellij.desktop"
           "org.gnome.Console.desktop"
           "HiFile.desktop"
           "org.gnome.Nautilus.desktop"
